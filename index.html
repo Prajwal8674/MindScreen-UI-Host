@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CogniCV - AI Quiz Dashboard</title>
+    <meta name="description" content="AI-powered Resume AI Quiz Platform">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="background"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">C</div>
+                <span class="logo-text">MindScreen</span>
+            </div>
+
+            <ul class="nav-menu">
+                <li class="nav-section">
+                    <span class="nav-section-title">Main Menu</span>
+                    <ul>
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link active">
+                                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="3" width="7" height="7" rx="1"/>
+                                    <rect x="14" y="3" width="7" height="7" rx="1"/>
+                                    <rect x="3" y="14" width="7" height="7" rx="1"/>
+                                    <rect x="14" y="14" width="7" height="7" rx="1"/>
+                                </svg>
+                                Dashboard
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="upload.html" class="nav-link">
+                                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                    <polyline points="14 2 14 8 20 8"/>
+                                    <line x1="12" y1="18" x2="12" y2="12"/>
+                                    <polyline points="9 15 12 12 15 15"/>
+                                </svg>
+                                Upload Resume
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="interview.html" class="nav-link">
+                                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                                </svg>
+                                quiz session
+                                <span class="nav-badge">AI</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="saved.html" class="nav-link">
+                                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+                                </svg>
+                                Saved Questions
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="results.html" class="nav-link">
+                                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                    <path d="M2 17l10 5 10-5"/>
+                                    <path d="M2 12l10 5 10-5"/>
+                                </svg>
+                                Results &amp; Feedback
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+
+                <li class="nav-section">
+                    <span class="nav-section-title">Account</span>
+                    <ul>
+                        <li class="nav-item">
+                            <a href="settings.html" class="nav-link">
+                                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="3"/>
+                                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                                </svg>
+                                Settings
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="login.html" class="nav-link">
+                                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+                                    <polyline points="16 17 21 12 16 7"/>
+                                    <line x1="21" y1="12" x2="9" y2="12"/>
+                                </svg>
+                                Logout
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="user-avatar">PP</div>
+                    <div class="user-info">
+                        <div class="user-name">Prajwal Patil</div>
+                        <div class="user-role">Free Plan</div>
+                    </div>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"/>
+                    </svg>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Navbar -->
+            <nav class="navbar">
+                <h1 class="page-title">Dashboard</h1>
+                <div class="navbar-right">
+                    <div class="search-box">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                        </svg>
+                        <input type="text" class="search-input" placeholder="Search questions...">
+                    </div>
+                    <button class="nav-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                        <span class="notification-dot"></span>
+                    </button>
+                    <button class="nav-btn" id="theme-toggle" title="Toggle Light/Dark Mode">
+                        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="4"/>
+                            <path d="M12 2v2"/><path d="M12 20v2"/>
+                            <path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/>
+                            <path d="M2 12h2"/><path d="M20 12h2"/>
+                            <path d="M6.34 17.66l-1.41 1.41"/><path d="M19.07 4.93l-1.41 1.41"/>
+                        </svg>
+                        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Welcome Hero -->
+            <section class="glass-card welcome-hero">
+                <div class="welcome-content">
+                    <h2>Welcome back, Prajwal! &#128075;</h2>
+                    <p>Upload your resume and let AI craft personalized quizzes based on your skills and experience.</p>
+                    <div class="welcome-actions">
+                        <a href="upload.html" class="btn btn-primary" style="width:auto;">
+                            Upload Resume
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                        <a href="interview.html" class="btn btn-secondary" style="width:auto;">Start Quiz</a>
+                    </div>
+                </div>
+                <div class="welcome-illustration">
+                    <svg width="200" height="200" viewBox="0 0 200 200" fill="none">
+                        <rect x="40" y="20" width="120" height="160" rx="8" stroke="var(--emerald-light)" stroke-width="2" fill="rgba(52,211,153,0.05)"/>
+                        <line x1="60" y1="50" x2="140" y2="50" stroke="var(--text-muted)" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="60" y1="70" x2="130" y2="70" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round"/>
+                        <line x1="60" y1="85" x2="120" y2="85" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round"/>
+                        <line x1="60" y1="100" x2="135" y2="100" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round"/>
+                        <line x1="60" y1="120" x2="110" y2="120" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round"/>
+                        <line x1="60" y1="135" x2="125" y2="135" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round"/>
+                        <line x1="60" y1="150" x2="100" y2="150" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round"/>
+                        <circle cx="155" cy="155" r="30" fill="rgba(52,211,153,0.15)" stroke="var(--emerald-light)" stroke-width="2"/>
+                        <path d="M145 155l7 7 13-13" stroke="var(--emerald-light)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </section>
+
+            <!-- Stats Cards -->
+            <section class="stats-grid">
+                <div class="glass-card glass-card-3d stat-card">
+                    <div class="stat-card-inner">
+                        <div class="stat-info">
+                            <h3>Quizzes Taken</h3>
+                            <div class="stat-value">24</div>
+                            <span class="stat-change positive">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/></svg>
+                                +5 this week
+                            </span>
+                        </div>
+                        <div class="stat-icon cyan">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--emerald-light)" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card glass-card-3d stat-card">
+                    <div class="stat-card-inner">
+                        <div class="stat-info">
+                            <h3>Questions Answered</h3>
+                            <div class="stat-value">186</div>
+                            <span class="stat-change positive">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/></svg>
+                                +32 this week
+                            </span>
+                        </div>
+                        <div class="stat-icon magenta">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+                                <line x1="12" y1="17" x2="12.01" y2="17"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card glass-card-3d stat-card">
+                    <div class="stat-card-inner">
+                        <div class="stat-info">
+                            <h3>Average Score</h3>
+                            <div class="stat-value">78%</div>
+                            <span class="stat-change positive">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/></svg>
+                                +4.2%
+                            </span>
+                        </div>
+                        <div class="stat-icon purple">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--coral)" stroke-width="2">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card glass-card-3d stat-card">
+                    <div class="stat-card-inner">
+                        <div class="stat-info">
+                            <h3>Saved Questions</h3>
+                            <div class="stat-value">42</div>
+                            <span class="stat-change positive">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/></svg>
+                                +8 new
+                            </span>
+                        </div>
+                        <div class="stat-icon success">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2">
+                                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Content Grid -->
+            <section class="content-grid">
+                <!-- Performance Chart -->
+                <div class="glass-card chart-card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Performance Overview</h2>
+                            <p class="card-subtitle">Your quiz scores over time</p>
+                        </div>
+                        <div class="card-actions">
+                            <button class="card-btn active">Weekly</button>
+                            <button class="card-btn">Monthly</button>
+                        </div>
+                    </div>
+                    <div class="chart-wrapper">
+                        <div class="chart-container">
+                            <div class="chart-y-axis">
+                                <span class="y-value">100%</span>
+                                <span class="y-value">80%</span>
+                                <span class="y-value">60%</span>
+                                <span class="y-value">40%</span>
+                                <span class="y-value">20%</span>
+                                <span class="y-value">0%</span>
+                            </div>
+                            <div class="chart-placeholder">
+                                <div class="chart-bar-group"><div class="chart-bar bar-emerald" style="height: 140px;"></div><span class="chart-label">Mon</span></div>
+                                <div class="chart-bar-group"><div class="chart-bar bar-gold" style="height: 160px;"></div><span class="chart-label">Tue</span></div>
+                                <div class="chart-bar-group"><div class="chart-bar bar-coral" style="height: 120px;"></div><span class="chart-label">Wed</span></div>
+                                <div class="chart-bar-group"><div class="chart-bar bar-teal" style="height: 180px;"></div><span class="chart-label">Thu</span></div>
+                                <div class="chart-bar-group"><div class="chart-bar bar-amber" style="height: 150px;"></div><span class="chart-label">Fri</span></div>
+                                <div class="chart-bar-group"><div class="chart-bar bar-emerald" style="height: 190px;"></div><span class="chart-label">Sat</span></div>
+                                <div class="chart-bar-group"><div class="chart-bar bar-gold" style="height: 170px;"></div><span class="chart-label">Sun</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="glass-card activity-card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Recent Activity</h2>
+                            <p class="card-subtitle">Your latest sessions</p>
+                        </div>
+                    </div>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-avatar" style="background: linear-gradient(135deg, var(--emerald-light), var(--emerald));">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg>
+                            </div>
+                            <div class="activity-content">
+                                <p class="activity-text"><strong>Resume uploaded</strong> — Full_Stack_Dev_Resume.pdf</p>
+                                <span class="activity-time">10 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-avatar" style="background: linear-gradient(135deg, var(--gold), var(--amber));">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                            </div>
+                            <div class="activity-content">
+                                <p class="activity-text"><strong>Quiz completed</strong> — React.js (Hard)</p>
+                                <span class="activity-time">2 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-avatar" style="background: linear-gradient(135deg, var(--coral), var(--gold));">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                            </div>
+                            <div class="activity-content">
+                                <p class="activity-text"><strong>Score: 85%</strong> — Node.js Backend Quiz</p>
+                                <span class="activity-time">Yesterday</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-avatar" style="background: linear-gradient(135deg, var(--success), var(--emerald));">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                            </div>
+                            <div class="activity-content">
+                                <p class="activity-text"><strong>Saved 5 questions</strong> — System Design</p>
+                                <span class="activity-time">2 days ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-avatar" style="background: linear-gradient(135deg, var(--warning), var(--gold));">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/></svg>
+                            </div>
+                            <div class="activity-content">
+                                <p class="activity-text"><strong>Quiz started</strong> — Python DSA (Medium)</p>
+                                <span class="activity-time">3 days ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skills Table -->
+                <div class="glass-card table-card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Extracted Skills</h2>
+                            <p class="card-subtitle">Skills parsed from your resume</p>
+                        </div>
+                        <div class="card-actions">
+                            <a href="upload.html" class="card-btn">Update Resume</a>
+                        </div>
+                    </div>
+                    <div class="table-wrapper">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Skill</th>
+                                    <th>Category</th>
+                                    <th>Proficiency</th>
+                                    <th>Questions</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><span style="color: var(--text-primary); font-weight: 500;">React.js</span></td>
+                                    <td>Frontend</td>
+                                    <td><span class="status-badge completed">Advanced</span></td>
+                                    <td><span class="table-amount">45</span></td>
+                                    <td><a href="interview.html" class="card-btn" style="display:inline-flex;">Start Quiz</a></td>
+                                </tr>
+                                <tr>
+                                    <td><span style="color: var(--text-primary); font-weight: 500;">Node.js</span></td>
+                                    <td>Backend</td>
+                                    <td><span class="status-badge completed">Advanced</span></td>
+                                    <td><span class="table-amount">38</span></td>
+                                    <td><a href="interview.html" class="card-btn" style="display:inline-flex;">Start Quiz</a></td>
+                                </tr>
+                                <tr>
+                                    <td><span style="color: var(--text-primary); font-weight: 500;">Python</span></td>
+                                    <td>Language</td>
+                                    <td><span class="status-badge processing">Intermediate</span></td>
+                                    <td><span class="table-amount">52</span></td>
+                                    <td><a href="interview.html" class="card-btn" style="display:inline-flex;">Start Quiz</a></td>
+                                </tr>
+                                <tr>
+                                    <td><span style="color: var(--text-primary); font-weight: 500;">MongoDB</span></td>
+                                    <td>Database</td>
+                                    <td><span class="status-badge processing">Intermediate</span></td>
+                                    <td><span class="table-amount">28</span></td>
+                                    <td><a href="interview.html" class="card-btn" style="display:inline-flex;">Start Quiz</a></td>
+                                </tr>
+                                <tr>
+                                    <td><span style="color: var(--text-primary); font-weight: 500;">AWS</span></td>
+                                    <td>Cloud</td>
+                                    <td><span class="status-badge pending">Beginner</span></td>
+                                    <td><span class="table-amount">34</span></td>
+                                    <td><a href="interview.html" class="card-btn" style="display:inline-flex;">Start Quiz</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bottom Grid -->
+            <section class="bottom-grid">
+                <!-- Skill Distribution -->
+                <div class="glass-card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Skill Distribution</h2>
+                            <p class="card-subtitle">From your resume</p>
+                        </div>
+                    </div>
+                    <div class="donut-container">
+                        <div class="donut-chart">
+                            <svg width="140" height="140" viewBox="0 0 140 140">
+                                <circle class="donut-bg" cx="70" cy="70" r="54"/>
+                                <circle class="donut-segment" cx="70" cy="70" r="54" stroke="var(--emerald-light)" stroke-dasharray="135.7 339.3" stroke-dashoffset="0"/>
+                                <circle class="donut-segment" cx="70" cy="70" r="54" stroke="var(--gold)" stroke-dasharray="101.8 339.3" stroke-dashoffset="-135.7"/>
+                                <circle class="donut-segment" cx="70" cy="70" r="54" stroke="var(--coral)" stroke-dasharray="67.9 339.3" stroke-dashoffset="-237.5"/>
+                            </svg>
+                            <div class="donut-center">
+                                <div class="donut-value">12</div>
+                                <div class="donut-label">Skills</div>
+                            </div>
+                        </div>
+                        <div class="donut-legend">
+                            <div class="legend-item"><span class="legend-color cyan"></span><span>Frontend (40%)</span></div>
+                            <div class="legend-item"><span class="legend-color magenta"></span><span>Backend (30%)</span></div>
+                            <div class="legend-item"><span class="legend-color purple"></span><span>DevOps (20%)</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Difficulty Breakdown -->
+                <div class="glass-card progress-card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Difficulty Breakdown</h2>
+                            <p class="card-subtitle">Performance by level</p>
+                        </div>
+                    </div>
+                    <div class="progress-item">
+                        <div class="progress-header"><span class="progress-label">Easy</span><span class="progress-value">92%</span></div>
+                        <div class="progress-bar"><div class="progress-fill cyan" style="width: 92%;"></div></div>
+                    </div>
+                    <div class="progress-item">
+                        <div class="progress-header"><span class="progress-label">Medium</span><span class="progress-value">74%</span></div>
+                        <div class="progress-bar"><div class="progress-fill magenta" style="width: 74%;"></div></div>
+                    </div>
+                    <div class="progress-item">
+                        <div class="progress-header"><span class="progress-label">Hard</span><span class="progress-value">58%</span></div>
+                        <div class="progress-bar"><div class="progress-fill purple" style="width: 58%;"></div></div>
+                    </div>
+                    <div class="progress-item">
+                        <div class="progress-header"><span class="progress-label">Expert</span><span class="progress-value">35%</span></div>
+                        <div class="progress-bar"><div class="progress-fill purple" style="width: 35%;"></div></div>
+                    </div>
+                </div>
+
+                <!-- Quick Start -->
+                <div class="glass-card quick-start-card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Quick Start</h2>
+                            <p class="card-subtitle">Jump into a session</p>
+                        </div>
+                    </div>
+                    <div class="quick-start-list">
+                        <a href="interview.html" class="quick-start-item">
+                            <div class="quick-start-icon" style="background: linear-gradient(135deg, rgba(52,211,153,0.2), rgba(52,211,153,0.05));">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--emerald-light)" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                            </div>
+                            <div>
+                                <span class="quick-start-title">quiz session</span>
+                                <span class="quick-start-desc">AI-powered quiz</span>
+                            </div>
+                        </a>
+                        <a href="interview.html" class="quick-start-item">
+                            <div class="quick-start-icon" style="background: linear-gradient(135deg, rgba(212,165,116,0.2), rgba(212,165,116,0.05));">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                            </div>
+                            <div>
+                                <span class="quick-start-title">MCQ Quiz</span>
+                                <span class="quick-start-desc">Multiple choice quiz</span>
+                            </div>
+                        </a>
+                        <a href="upload.html" class="quick-start-item">
+                            <div class="quick-start-icon" style="background: linear-gradient(135deg, rgba(224,122,95,0.2), rgba(224,122,95,0.05));">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--coral)" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                            </div>
+                            <div>
+                                <span class="quick-start-title">New Resume</span>
+                                <span class="quick-start-desc">Upload &amp; analyze</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+    </button>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>Copyright &copy; 2026 CogniCV. AI-Powered AI Quiz Platform</p>
+    </footer>
+
+    <script src="templatemo-glass-admin-script.js"></script>
+</body>
+</html>

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Resume - CogniCV</title>
+    <meta name="description" content="Upload your resume for AI-powered quizzes">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="background"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">C</div>
+                <span class="logo-text">CogniCV</span>
+            </div>
+
+            <ul class="nav-menu">
+                <li class="nav-section">
+                    <span class="nav-section-title">Main Menu</span>
+                    <ul>
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">
+                                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/>
+                                    <rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+                                </svg>
+                                Dashboard
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="upload.html" class="nav-link active">
+                                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                    <polyline points="14 2 14 8 20 8"/>
+                                    <line x1="12" y1="18" x2="12" y2="12"/>
+                                    <polyline points="9 15 12 12 15 15"/>
+                                </svg>
+                                Upload Resume
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="interview.html" class="nav-link">
+                                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                                </svg>
+                                quiz session
+                                <span class="nav-badge">AI</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="saved.html" class="nav-link">
+                                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+                                </svg>
+                                Saved Questions
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="results.html" class="nav-link">
+                                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
+                                </svg>
+                                Results &amp; Feedback
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="nav-section">
+                    <span class="nav-section-title">Account</span>
+                    <ul>
+                        <li class="nav-item">
+                            <a href="settings.html" class="nav-link">
+                                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="3"/>
+                                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+                                </svg>
+                                Settings
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="login.html" class="nav-link">
+                                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+                                    <polyline points="16 17 21 12 16 7"/>
+                                    <line x1="21" y1="12" x2="9" y2="12"/>
+                                </svg>
+                                Logout
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="user-avatar">PP</div>
+                    <div class="user-info">
+                        <div class="user-name">Prajwal Patil</div>
+                        <div class="user-role">Free Plan</div>
+                    </div>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"/>
+                    </svg>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Navbar -->
+            <nav class="navbar">
+                <div class="page-header">
+                    <h1 class="page-title">Upload Resume</h1>
+                    <div class="page-breadcrumb">
+                        <a href="index.html">Dashboard</a>
+                        <span>/</span>
+                        <span>Upload Resume</span>
+                    </div>
+                </div>
+                <div class="navbar-right">
+                    <button class="nav-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                        <span class="notification-dot"></span>
+                    </button>
+                    <button class="nav-btn" id="theme-toggle" title="Toggle Light/Dark Mode">
+                        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="4"/>
+                            <path d="M12 2v2"/><path d="M12 20v2"/>
+                            <path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/>
+                            <path d="M2 12h2"/><path d="M20 12h2"/>
+                            <path d="M6.34 17.66l-1.41 1.41"/><path d="M19.07 4.93l-1.41 1.41"/>
+                        </svg>
+                        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                    </button>
+                </div>
+            </nav>
+
+            <!-- Upload Section -->
+            <section class="upload-section">
+                <div class="glass-card upload-card">
+                    <div class="upload-zone" id="upload-zone">
+                        <div class="upload-icon">
+                            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="var(--emerald-light)" stroke-width="1.5">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                <polyline points="14 2 14 8 20 8"/>
+                                <line x1="12" y1="18" x2="12" y2="12"/>
+                                <polyline points="9 15 12 12 15 15"/>
+                            </svg>
+                        </div>
+                        <h3 class="upload-title">Drop your resume here</h3>
+                        <p class="upload-subtitle">or click to browse files</p>
+                        <p class="upload-formats">Supports PDF, DOC, DOCX (Max 10MB)</p>
+                        <input type="file" id="resume-input" accept=".pdf,.doc,.docx" hidden>
+                        <button class="btn btn-primary upload-btn" style="width: auto; margin-top: 20px;">
+                            Choose File
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                <polyline points="14 2 14 8 20 8"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Upload Progress (hidden by default) -->
+                <div class="glass-card upload-progress-card" id="upload-progress" style="display: none;">
+                    <div class="upload-file-info">
+                        <div class="upload-file-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--emerald-light)" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                <polyline points="14 2 14 8 20 8"/>
+                            </svg>
+                        </div>
+                        <div class="upload-file-details">
+                            <span class="upload-file-name" id="file-name">Resume.pdf</span>
+                            <span class="upload-file-size" id="file-size">2.4 MB</span>
+                        </div>
+                        <span class="status-badge completed" id="upload-status">Uploaded</span>
+                    </div>
+                    <div class="progress-item" style="margin-top: 16px;">
+                        <div class="progress-bar"><div class="progress-fill cyan" id="upload-bar" style="width: 100%;"></div></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- AI Analysis Section -->
+            <section class="content-grid" style="grid-template-columns: 1fr 1fr;">
+                <!-- Extracted Skills -->
+                <div class="glass-card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Extracted Skills</h2>
+                            <p class="card-subtitle">AI-detected skills from your resume</p>
+                        </div>
+                    </div>
+                    <div class="skills-tags">
+                        <span class="skill-tag skill-tag-primary">React.js</span>
+                        <span class="skill-tag skill-tag-primary">Node.js</span>
+                        <span class="skill-tag skill-tag-secondary">Python</span>
+                        <span class="skill-tag skill-tag-secondary">JavaScript</span>
+                        <span class="skill-tag skill-tag-primary">MongoDB</span>
+                        <span class="skill-tag skill-tag-accent">AWS</span>
+                        <span class="skill-tag skill-tag-secondary">TypeScript</span>
+                        <span class="skill-tag skill-tag-primary">Express.js</span>
+                        <span class="skill-tag skill-tag-accent">Docker</span>
+                        <span class="skill-tag skill-tag-secondary">Git</span>
+                        <span class="skill-tag skill-tag-accent">REST APIs</span>
+                        <span class="skill-tag skill-tag-primary">Next.js</span>
+                    </div>
+                </div>
+
+                <!-- Detected Projects -->
+                <div class="glass-card">
+                    <div class="card-header">
+                        <div>
+                            <h2 class="card-title">Detected Projects</h2>
+                            <p class="card-subtitle">Projects identified from your resume</p>
+                        </div>
+                    </div>
+                    <div class="project-list">
+                        <div class="project-item">
+                            <div class="project-icon" style="background: linear-gradient(135deg, rgba(52,211,153,0.2), rgba(52,211,153,0.05));">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--emerald-light)" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                            </div>
+                            <div class="project-info">
+                                <span class="project-name">E-Commerce Platform</span>
+                                <span class="project-tech">React, Node.js, MongoDB</span>
+                            </div>
+                        </div>
+                        <div class="project-item">
+                            <div class="project-icon" style="background: linear-gradient(135deg, rgba(212,165,116,0.2), rgba(212,165,116,0.05));">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                            </div>
+                            <div class="project-info">
+                                <span class="project-name">Real-time Chat App</span>
+                                <span class="project-tech">Socket.io, Express, React</span>
+                            </div>
+                        </div>
+                        <div class="project-item">
+                            <div class="project-icon" style="background: linear-gradient(135deg, rgba(224,122,95,0.2), rgba(224,122,95,0.05));">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--coral)" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg>
+                            </div>
+                            <div class="project-info">
+                                <span class="project-name">ML Data Pipeline</span>
+                                <span class="project-tech">Python, AWS, Docker</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Start Interview Section -->
+            <section class="glass-card start-interview-section">
+                <div class="start-interview-content">
+                    <div>
+                        <h2 class="card-title" style="font-size: 22px; margin-bottom: 8px;">Ready to start your quiz session?</h2>
+                        <p class="card-subtitle">Choose your quiz type and difficulty level to begin</p>
+                    </div>
+                    <div class="start-interview-controls">
+                        <div class="form-group-settings">
+                            <label>Quiz Type</label>
+                            <select class="settings-select" id="interview-type">
+                                <option value="quiz" selected>MCQ Quiz</option>
+                                <option value="mixed">Mixed (MCQ + Short Answer)</option>
+                                <option value="timed">Timed Challenge</option>
+                            </select>
+                        </div>
+                        <div class="form-group-settings">
+                            <label>Difficulty</label>
+                            <select class="settings-select" id="difficulty-level">
+                                <option value="easy">Easy</option>
+                                <option value="medium" selected>Medium</option>
+                                <option value="hard">Hard</option>
+                                <option value="expert">Expert</option>
+                            </select>
+                        </div>
+                        <a href="interview.html" class="btn btn-primary" style="width: auto; height: fit-content; align-self: flex-end;">
+                            Start Now
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Previous Resumes -->
+            <section class="glass-card table-card" style="margin-top: 24px;">
+                <div class="card-header">
+                    <div>
+                        <h2 class="card-title">Previous Uploads</h2>
+                        <p class="card-subtitle">Your uploaded resume history</p>
+                    </div>
+                </div>
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>File Name</th>
+                                <th>Upload Date</th>
+                                <th>Skills Found</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="table-user">
+                                        <div class="table-avatar" style="background: linear-gradient(135deg, var(--emerald-light), var(--emerald));">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg>
+                                        </div>
+                                        <div class="table-user-info">
+                                            <span class="table-user-name">Full_Stack_Dev_Resume.pdf</span>
+                                            <span class="table-user-email">2.4 MB</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Mar 10, 2026</td>
+                                <td><span class="table-amount">12</span></td>
+                                <td><span class="status-badge completed">Active</span></td>
+                                <td><button class="card-btn">Use This</button></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="table-user">
+                                        <div class="table-avatar" style="background: linear-gradient(135deg, var(--gold), var(--amber));">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg>
+                                        </div>
+                                        <div class="table-user-info">
+                                            <span class="table-user-name">Backend_Engineer_Resume.pdf</span>
+                                            <span class="table-user-email">1.8 MB</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Feb 28, 2026</td>
+                                <td><span class="table-amount">9</span></td>
+                                <td><span class="status-badge pending">Archived</span></td>
+                                <td><button class="card-btn">Use This</button></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="table-user">
+                                        <div class="table-avatar" style="background: linear-gradient(135deg, var(--coral), var(--gold));">
+                                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg>
+                                        </div>
+                                        <div class="table-user-info">
+                                            <span class="table-user-name">Data_Science_Resume.docx</span>
+                                            <span class="table-user-email">1.2 MB</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Jan 15, 2026</td>
+                                <td><span class="table-amount">8</span></td>
+                                <td><span class="status-badge pending">Archived</span></td>
+                                <td><button class="card-btn">Use This</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+    </button>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>Copyright &copy; 2026 CogniCV. AI-Powered AI Quiz Platform</p>
+    </footer>
+
+    <script src="templatemo-glass-admin-script.js"></script>
+</body>
+</html>
